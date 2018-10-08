@@ -1,1 +1,1 @@
-[[https://github.com/flemingtonlab/spliceV/blob/master/exampleplot.tif]]
+[[https://github.com/flemingtonlab/spliceV/blob/master/example/farsa.tif]]
